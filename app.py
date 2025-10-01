@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 # Load model
-model_pipeline = joblib.load(r"ML_Projects\heart_disease_pred\heart-prediction\model_pipeline.pkl")
+model_pipeline = joblib.load(r"model_pipe.pkl")
 
 
 
@@ -64,3 +64,4 @@ if predict_btn:
         st.error(f"⚠️ High Risk of Heart Disease (Probability: {prob:.2f})")
     else:
         st.success(f"✅ Low Risk of Heart Disease (Probability: {prob:.2f})")
+
